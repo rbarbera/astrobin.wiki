@@ -1,3 +1,3 @@
-* [Artículos](Art%C3%ADculos)
-* Referencias
+* [Artículos](Artículos)
+* [Proveedores](Proveedores)
 * Código Fuente
