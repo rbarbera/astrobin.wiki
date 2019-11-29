@@ -1,18 +1,17 @@
-# Enlaces de interés
-## Proveedores
+# Tiendas
 * [AstroShop](https://www.astroshop.es/)
 * [TelescopioMania](https://www.telescopiomania.com)
 * [Alpha Cygni](https://www.alphacygni.com)
 * [Valkanik](https://www.valkanik.com/)
 
-## Hardware
+# Hardware
 * [SkyWatcher](http://skywatcher.com)
 * [ZWO](https://astronomy-imaging-camera.com)
 * [QHYCCD](https://www.qhyccd.com/)
 * [The Shoestring Astronomy](http://www.store.shoestringastronomy.com)
 * [StellarMate](https://stellarmate.com)
 
-## Software
+# Software
 * [Astro Photography Tool](https://www.ideiki.com/astro/Default.aspx)
 * [BackyardEOS / BackyardNIKON](https://www.otelescope.com/store/category/2-backyardeos/)
 * [PHD2 Guiding](https://openphdguiding.org)
