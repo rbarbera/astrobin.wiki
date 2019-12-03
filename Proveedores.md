@@ -23,3 +23,4 @@
 * [N.I.N.A](https://nighttime-imaging.eu/)
 * [Sequator](https://sites.google.com/site/sequatorglobal/)
 * [Pixelinsight](http://pixinsight.com)
+* [Wine apps](http://w5jck.com/winebottler-apps.html)
