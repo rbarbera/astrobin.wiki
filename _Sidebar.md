@@ -3,5 +3,5 @@
   * [Artículos](Artículos)
   * [Proveedores](Proveedores)
   * [Hardware](Hardware)
-  * [Softwate](Software)
+  * [Software](Software)
   * [Código Fuente](Fuentes)
