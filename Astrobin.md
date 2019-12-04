@@ -1,3 +1,7 @@
+## Foros
+
+* [Compraventa](https://groups.google.com/forum/m/#!forum/CompraVentaMaterialAstronomia)
+
 ## Referencias
 
 * [Artículos](Artículos)
