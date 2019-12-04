@@ -1,4 +1,4 @@
-* [Home](Astrobin)
+* [Astrobin](Astrobin)
 * [AZ-GTi](AZ-GTi)
 * Referencias
   * [Artículos](Artículos)
