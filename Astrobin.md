@@ -2,4 +2,6 @@
 
 * [Artículos](Artículos)
 * [Proveedores](Proveedores)
+* [Hardware](Hardware)
+* [Software](Software)
 * [Código Fuente](Fuentes)
