@@ -1,0 +1,1 @@
+![Polar Wedge](images/polarWedge.jpg)
