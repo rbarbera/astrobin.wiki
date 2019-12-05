@@ -1,5 +1,8 @@
 * [Astrobin](Astrobin)
-* [AZ-GTi](AZ-GTi)
+* DIY
+  * [AZ-GTi modo equatorial](AZ-GTi)
+  * [Focuser](myFocuserPro)
+  * [Field Rotator](FieldRotator)
 * Referencias
   * [Artículos](Artículos)
   * [Proveedores](Proveedores)
