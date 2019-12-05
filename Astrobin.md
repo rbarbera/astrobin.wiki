@@ -5,7 +5,9 @@
 ## Foros
 
 * [Compraventa](https://groups.google.com/forum/m/#!forum/CompraVentaMaterialAstronomia)
-* [AZ-GTi en CloudyNights](https://www.cloudynights.com/topic/586532-new-skywatcher-az-gti-goto-wifi-mount)
+* [ZWO](https://bbs.astronomy-imaging-camera.com)
+* [INDI](https://indilib.org/forum.html)
+* [CloudyNights](https://www.cloudynights.com/index/)
 
 ## Referencias
 
