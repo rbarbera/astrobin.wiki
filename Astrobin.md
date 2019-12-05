@@ -1,6 +1,6 @@
-## Sky-Watcher AZ-GTi
+## DIY
 
-* Modificaciones de la [AZ-GTi](AZ-GTi)
+* [DIY](DIY)
 
 ## Foros
 
