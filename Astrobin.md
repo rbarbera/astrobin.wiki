@@ -8,6 +8,7 @@
 * [ZWO](https://bbs.astronomy-imaging-camera.com)
 * [INDI](https://indilib.org/forum.html)
 * [CloudyNights](https://www.cloudynights.com/index/)
+* [CloudMakers](http://bb.cloudmakers.eu)
 
 ## Referencias
 
