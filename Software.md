@@ -1,3 +1,4 @@
+* [CloudMakers](http://www.cloudmakers.eu/xindi/)
 * [Astro Photography Tool](https://www.ideiki.com/astro/Default.aspx)
 * [BackyardEOS / BackyardNIKON](https://www.otelescope.com/store/category/2-backyardeos/)
 * [PHD2 Guiding](https://openphdguiding.org)
