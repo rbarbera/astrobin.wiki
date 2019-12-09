@@ -1,6 +1,7 @@
 # Standars
 * [ASCOM](https://ascom-standards.org/index.htm)
 * [INDI](https://www.indilib.org/)
+* [INDIGO](http://www.indigo-astronomy.org)
 
 # Repositorios
 * [ASCOM](https://github.com/rbarbera/ASCOMPlatform)
