@@ -1,7 +1,7 @@
 * [Astrobin](Astrobin)
 * DIY
   * [Arduino](https://www.arduino.cc)
-  * [AZ-GTi modo equatorial](AZ-GTi)
+  * [AZ-GTi](AZ-GTi)
   * [Focuser](myFocuserPro)
   * [Field Rotator](FieldRotator)
 * Referencias
