@@ -8,7 +8,7 @@ Para poder utilizar la montura en modo equatorial es necesario:
 
 * Cuña ecuatorial SkyWatcher para Star Adventurer o similar.
 * Contrapeso y barra de contrapeso para Star Adventurer o similar.
-* Hay que updatar el firmware de la montura a una versión 3.20 o superior
+* Hay que actualizar el firmware de la montura a una versión 3.20 o superior. Tanto el firmware, como el software necesario para la actualización está disponible en la [página de soporte](http://skywatcher.com/download/software/motor-control-firmware/) de SkyWatcher
 
 ## Cuña ecuatorial SkyWatcher
 ### Problema
