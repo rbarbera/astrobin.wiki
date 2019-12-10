@@ -6,11 +6,11 @@
 
 Para poder utilizar la montura en modo equatorial es necesario:
 
-* Sky-Watcher polar wedge for Stellar Adventurer o similar.
-* Sky-Watcher weight for Stellar Adventurer o similar.
+* Cuña ecuatorial SkyWatcher para Star Adventurer o similar.
+* Contrapeso y barra de contrapeso para Star Adventurer o similar.
 * Hay que updatar el firmware de la montura a una versión 3.20 o superior
 
-## Sky-Watcher polar wedge
+## Cuña ecuatorial SkyWatcher
 ### Problema
 El pomo para cerrar el adaptador en cola de milano del polar wedge interfiere con la montura y no la deja girar en RA.
 ![Interferencia pomo](images/inteferenciaPomo.jpg)
@@ -19,7 +19,7 @@ Eliminar el pomo y sustituirlo con un tornillo M8 con cabeza allen.
 ![Solución pomo](images/pomoSimple.jpg)
 ![Solución pomo](images/pomoSimple2.jpg)
 
-## Sky-Watcher weight
+## Barra de contrapesos
 ### Problema
 La barra de contrapesos es de 12mm de diámetro pero lleva una reducción a una rosca de M8. La montura AZ-GTi tiene una rosca M12, así que la barra no entra.
 ![Barra contrapeso](images/ejeM12.jpg)
