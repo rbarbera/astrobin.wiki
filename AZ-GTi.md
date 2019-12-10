@@ -1,6 +1,8 @@
 # Software
 [INDIGO drivers](https://github.com/indigo-astronomy/indigo/tree/master/indigo_drivers/mount_synscan)
 
+Para utilizar drivers INDIGO la conexión por WiFi es mediante la URL `synscan://host:port` Si en su lugar se utiliza `synscan://` debería lanzarse un proceso de búsqueda automática de la montura.
+
 # Modo Equatorial
 ![Equatorial](images/polarFinal.jpg)
 
