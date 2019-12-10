@@ -1,4 +1,4 @@
-* [Astrobin](Astrobin)
+* [Astrobin](Home)
 * DIY
   * [Arduino](https://www.arduino.cc)
   * [AZ-GTi](AZ-GTi)
