@@ -1,5 +1,5 @@
 * [Arduino](https://www.arduino.cc)
-* [AZ-GTi modo equatorial](AZ-GTi)
+* [AZ-GTi](AZ-GTi)
 * [Focuser](MyFocuserPro)
 * [Field Rotator](FieldRotator)
 * [AstroBerry](https://www.astroberry.io/)
