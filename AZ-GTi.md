@@ -13,7 +13,6 @@ Para poder utilizar la montura en modo equatorial es necesario:
 ## Sky-Watcher polar wedge
 ### Problema
 El pomo para cerrar el adaptador en cola de milano del polar wedge interfiere con la montura y no la deja girar en RA.
-![Polar Wedge](images/polarWedge.jpg)
 ![Interferencia pomo](images/inteferenciaPomo.jpg)
 ### Solución
 Eliminar el pomo y sustituirlo con un tornillo M8 con cabeza allen.
