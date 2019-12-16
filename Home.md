@@ -9,6 +9,7 @@
 * [INDI](https://indilib.org/forum.html)
 * [CloudyNights](https://www.cloudynights.com/index/)
 * [CloudMakers](http://bb.cloudmakers.eu)
+* [Affinity Photo](https://forum.affinity.serif.com/index.php)
 
 ## Referencias
 
