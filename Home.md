@@ -1,3 +1,5 @@
+![M42](images/m42.jpg)
+
 ## DIY
 
 * [DIY](DIY)
