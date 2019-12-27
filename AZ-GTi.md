@@ -1,11 +1,13 @@
 ![TV-85](images/tv85AzGTi.jpg)
 
 # Software
-[INDIGO drivers](https://github.com/indigo-astronomy/indigo/tree/master/indigo_drivers/mount_synscan)
 
-El driver EQMod de INDILib admite la conexión directa con la montura via WiFi. En conexión se indica ethernet y se introduce la IP de la montura (normalmente 192.168.4.1) y el puerto 11880 del protocolo UDP.
+## INDILib and Ekos
+El driver EQMod de INDILib, incluido en la distribución standard de KStars/Ekos admite la conexión directa con la montura via WiFi. En los parámetros de conexión se selecciona ethernet y se introduce la IP de la montura (normalmente 192.168.4.1) y el puerto 11880 del protocolo UDP.
 
+## INDIGO
 Para conectar con los drivers INDIGO la conexión por WiFi se utiliza la URL `synscan://host:port`. Si en su lugar se utiliza `synscan://` debería lanzarse un proceso de búsqueda automática de la montura. La conexión se realiza mediante UDP al puerto 11880.
+[INDIGO drivers](https://github.com/indigo-astronomy/indigo/tree/master/indigo_drivers/mount_synscan)
 
 # Modo Equatorial
 ![Equatorial](images/polarFinal.jpg)
