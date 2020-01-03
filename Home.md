@@ -13,6 +13,7 @@
 * [CloudMakers](http://bb.cloudmakers.eu)
 * [Affinity Photo](https://forum.affinity.serif.com/index.php)
 * [ASTAP & HNSKY](http://www.hnsky.org/forum/index.php)
+* [PHD2](https://groups.google.com/forum/m/?fromgroups#!forum/open-phd-guiding)
 
 ## Referencias
 
